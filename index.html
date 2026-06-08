@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pikuza Julya — авторский барельеф, скульптурная лепнина и декоративная отделка интерьеров." />
+  <title>Pikuza Julya — барельеф и скульптурная лепнина</title>
+  <link rel="icon" href="images/logo-pikuza-julya-nav.png" type="image/png" />
+
+  <!-- Шрифты: Cormorant (заголовки) + Outfit (интерфейс) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: '#E5DDD2',
+            beige: '#C9B9A4',
+            terracotta: '#C45C2C',
+            gold: '#D4A853',
+            marble: '#F4F0E8',
+            charcoal: '#0C0B0A',
+            stone: '#6B6560',
+            ink: '#0C0B0A',
+          },
+          fontFamily: {
+            sans: ['Outfit', 'system-ui', 'sans-serif'],
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+          },
+          letterSpacing: {
+            tighter: '-0.04em',
+            mega: '0.32em',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --sand: #E5DDD2;
+      --beige: #C9B9A4;
+      --terracotta: #C45C2C;
+      --gold: #D4A853;
+      --marble: #F4F0E8;
+      --charcoal: #0C0B0A;
+      --stone: #6B6560;
+      --ink: #0C0B0A;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html.lenis, html.lenis body { height: auto; }
+    .lenis.lenis-smooth { scroll-behavior: auto !important; }
+    .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+    .lenis.lenis-stopped { overflow: hidden; }
+    .lenis.lenis-scrolling iframe { pointer-events: none; }
+
+    body {
+      font-family: 'Outfit', system-ui, sans-serif;
+      background: var(--marble);
+      color: var(--charcoal);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .font-display, h1, h2, h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+    }
+
+    .section-label::before {
+      content: '';
+      width: 2rem;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .text-gradient {
+      background: linear-gradient(120deg, #f0d78a 0%, #d4a853 45%, #c45c2c 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem 1.75rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      background: linear-gradient(135deg, #e8c96a, #d4a853);
+      border-radius: 9999px;
+      box-shadow: 0 4px 24px rgba(212, 168, 83, 0.35);
+      transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(212, 168, 83, 0.45);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      padding: 1rem 1.75rem;
+      font-weight: 500;
+      font-size: 0.9rem;
+      color: var(--marble);
+      border: 1px solid rgba(244, 240, 232, 0.35);
+      border-radius: 9999px;
+      backdrop-filter: blur(8px);
+      transition: background 0.35s ease, border-color 0.35s ease;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(244, 240, 232, 0.08);
+      border-color: rgba(244, 240, 232, 0.55);
+    }
+
+    .headline-xl {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 0.92;
+    }
+
+    .brand-logo {
+      display: inline-block;
+      text-decoration: none;
+      line-height: 0;
+      transition: transform 0.35s var(--ease-out), filter 0.35s ease;
+    }
+
+    .brand-logo:hover {
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .brand-logo:hover .brand-logo__img--nav {
+      filter:
+        drop-shadow(0 2px 12px rgba(212, 168, 83, 0.55))
+        drop-shadow(0 0 24px rgba(212, 168, 83, 0.25))
+        brightness(1.06);
+    }
+
+    .brand-logo__img {
+      display: block;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-logo__img--nav {
+      height: 3rem;
+      max-width: min(62vw, 18rem);
+      filter:
+        drop-shadow(0 1px 8px rgba(0, 0, 0, 0.45))
+        drop-shadow(0 0 20px rgba(212, 168, 83, 0.18));
+      transition: filter 0.35s ease;
+    }
+
+    @media (min-width: 768px) {
+      .brand-logo__img--nav {
+        height: 3.65rem;
+        max-width: 21rem;
+      }
+    }
+
+    .brand-logo__img--footer {
+      height: auto;
+      width: min(100%, 20rem);
+      filter: drop-shadow(0 4px 24px rgba(0, 0, 0, 0.35));
+    }
+
+    .hero-overlay {
+      background:
+        linear-gradient(180deg, rgba(12, 11, 10, 0.35) 0%, transparent 35%),
+        linear-gradient(165deg, rgba(12, 11, 10, 0.75) 0%, rgba(12, 11, 10, 0.35) 50%, rgba(196, 92, 44, 0.2) 100%);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem 3rem;
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(244, 240, 232, 0.12);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--marble);
+      letter-spacing: -0.03em;
+    }
+
+    .hero-stat span {
+      font-size: 0.75rem;
+      color: rgba(244, 240, 232, 0.5);
+      letter-spacing: 0.06em;
+    }
+
+    .about-img-wrap {
+      border-radius: 1.25rem;
+      box-shadow: 0 40px 80px rgba(12, 11, 10, 0.18);
+    }
+
+    .about-img-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -12px -12px 12px 12px;
+      border: 1px solid rgba(212, 168, 83, 0.35);
+      border-radius: 1.5rem;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    #gallery {
+      background: var(--ink) !important;
+    }
+
+    .benefit-card {
+      text-align: left;
+      padding: 1.75rem;
+      border-radius: 1.25rem;
+      background: rgba(255, 255, 255, 0.65);
+      border: 1px solid rgba(12, 11, 10, 0.06);
+      transition: transform 0.4s var(--ease-out), box-shadow 0.4s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(12, 11, 10, 0.08);
+    }
+
+    .benefit-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1;
+      color: rgba(196, 92, 44, 0.15);
+      margin-bottom: 1rem;
+    }
+
+    .benefit-icon {
+      background: linear-gradient(145deg, var(--sand), #fff);
+      border: 1px solid rgba(12, 11, 10, 0.05);
+    }
+
+    .contact-form {
+      background: rgba(255, 255, 255, 0.85) !important;
+      border: 1px solid rgba(12, 11, 10, 0.08) !important;
+      border-radius: 1.5rem !important;
+      box-shadow: 0 24px 64px rgba(12, 11, 10, 0.1) !important;
+      backdrop-filter: none !important;
+    }
+
+    .form-input {
+      border-radius: 0.75rem;
+      border-color: rgba(12, 11, 10, 0.1);
+      background: var(--marble);
+    }
+
+    .contact-submit {
+      border-radius: 0.75rem !important;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      background: var(--ink) !important;
+      transition: background 0.3s ease, transform 0.3s var(--ease-out) !important;
+    }
+
+    .contact-submit:hover {
+      background: var(--terracotta) !important;
+      transform: translateY(-1px);
+    }
+
+    .scroll-hint {
+      font-size: 0.65rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: rgba(244, 240, 232, 0.4);
+    }
+
+    /* Обёртка для smooth-scroll (структура как у ScrollSmoother) */
+    #smooth-wrapper {
+      overflow: hidden;
+      width: 100%;
+    }
+
+    #smooth-content {
+      will-change: transform;
+    }
+
+    .hero-bg {
+      transform: scale(1.08);
+      will-change: transform;
+    }
+
+    .glass-card {
+      background: rgba(247, 245, 242, 0.12);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 8px 32px rgba(42, 40, 38, 0.12);
+    }
+
+    /* Текстура фона: внутренний слой «дышит» при скролле (см. initBreathingTexture) */
+    .breathing-texture-wrap {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .breathing-texture-inner {
+      position: absolute;
+      inset: -18%;
+      will-change: transform;
+      transform-origin: center center;
+    }
+
+    .breathing-texture-pulse {
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      transform-origin: center center;
+      animation: texture-breathe 14s ease-in-out infinite;
+    }
+
+    @keyframes texture-breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.045); }
+    }
+
+    .section-texture .breathing-texture-inner {
+      opacity: 0.07;
+    }
+
+    #benefits .breathing-texture-inner {
+      opacity: 0.05;
+    }
+
+    /* ========== ГАЛЕРЕЯ v2: стабильная сетка + lightbox без View Transitions ========== */
+    .gallery-mosaic {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 900px) {
+      .gallery-mosaic {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 200px;
+        gap: 14px;
+      }
+    }
+
+    .gallery-tile {
+      position: relative;
+      margin: 0;
+      padding: 0;
+      border: none;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      background: #161514;
+      opacity: 1;
+      transform: none;
+      transition: transform 0.35s var(--ease-out), box-shadow 0.35s ease;
+    }
+
+    .gallery-tile.is-visible {
+      animation: tile-in 0.65s var(--ease-out) both;
+    }
+
+    @keyframes tile-in {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    .gallery-tile:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    .gallery-tile:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .gallery-tile--hero {
+      grid-column: span 2;
+      grid-row: span 1;
+    }
+
+    @media (min-width: 900px) {
+      .gallery-tile--hero {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+    }
+
+    .gallery-tile__media {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 160px;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #1a1918;
+    }
+
+    .gallery-tile--hero .gallery-tile__media {
+      aspect-ratio: 16 / 11;
+      min-height: 240px;
+    }
+
+    @media (min-width: 900px) {
+      .gallery-tile--hero .gallery-tile__media {
+        min-height: 100%;
+        aspect-ratio: auto;
+        height: 100%;
+      }
+      .gallery-tile:not(.gallery-tile--hero) .gallery-tile__media {
+        height: 100%;
+        min-height: 0;
+        aspect-ratio: auto;
+      }
+    }
+
+    .gallery-tile__img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s var(--ease-out);
+    }
+
+    .gallery-tile:hover .gallery-tile__img {
+      transform: scale(1.05);
+    }
+
+    .gallery-tile__info {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 2.5rem 1rem 1rem;
+      background: linear-gradient(to top, rgba(12, 11, 10, 0.92) 0%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .gallery-tile__title {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--marble);
+      line-height: 1.15;
+    }
+
+    .gallery-tile--hero .gallery-tile__title {
+      font-size: 1.5rem;
+    }
+
+    @media (min-width: 900px) {
+      .gallery-tile--hero .gallery-tile__title {
+        font-size: 1.85rem;
+      }
+    }
+
+    .gallery-tile__meta {
+      display: block;
+      margin-top: 0.2rem;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(244, 240, 232, 0.55);
+    }
+
+    /* Lightbox — вне Lenis, простая анимация */
+    body.lightbox-open {
+      overflow: hidden;
+    }
+
+    #gallery-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    #gallery-lightbox.is-active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox__backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(8, 7, 6, 0.94);
+      cursor: pointer;
+    }
+
+    .lightbox__close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      z-index: 5;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--marble);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.25s ease;
+    }
+
+    .lightbox__close:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .lightbox__nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 48px;
+      height: 48px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--marble);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (min-width: 768px) {
+      .lightbox__nav { display: flex; }
+    }
+
+    .lightbox__nav--prev { left: 1rem; }
+    .lightbox__nav--next { right: 1rem; }
+
+    .lightbox__stage {
+      position: relative;
+      z-index: 2;
+      max-width: min(1100px, 94vw);
+      max-height: 78vh;
+      transform: scale(0.94);
+      opacity: 0;
+      transition: transform 0.4s var(--ease-out), opacity 0.35s ease;
+    }
+
+    #gallery-lightbox.is-active .lightbox__stage {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .lightbox__img {
+      display: block;
+      max-width: min(1100px, 94vw);
+      max-height: 78vh;
+      width: auto;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+      transition: opacity 0.25s ease;
+    }
+
+    .lightbox__img.is-loading {
+      opacity: 0.4;
+    }
+
+    .lightbox__footer {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 3;
+      padding: 2rem 1.25rem 1.5rem;
+      background: linear-gradient(to top, rgba(8, 7, 6, 1), transparent);
+      pointer-events: none;
+    }
+
+    .lightbox__title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--marble);
+    }
+
+    .lightbox__meta {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(244, 240, 232, 0.5);
+      margin-top: 0.25rem;
+    }
+
+    .lightbox__counter {
+      font-size: 0.7rem;
+      color: rgba(244, 240, 232, 0.35);
+      margin-top: 0.5rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lightbox__swipe-hint {
+      display: none;
+      margin-top: 0.65rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(244, 240, 232, 0.28);
+    }
+
+    @media (max-width: 767px) {
+      #gallery-lightbox.is-active {
+        touch-action: none;
+      }
+
+      .lightbox__stage {
+        touch-action: pan-y pinch-zoom;
+        width: 100%;
+        max-width: 100%;
+        padding: 0 0.5rem;
+      }
+
+      .lightbox__swipe-hint {
+        display: block;
+      }
+    }
+
+    .lightbox__img.is-swiping {
+      transition: none;
+      will-change: transform;
+    }
+
+    .lightbox__img.snap-back {
+      transition: transform 0.35s var(--ease-out);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 1px;
+      background: var(--gold);
+      transition: width 0.35s ease;
+    }
+    .nav-link:hover::after { width: 100%; }
+
+    .benefit-icon {
+      background: linear-gradient(135deg, var(--sand), var(--beige));
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201, 169, 98, 0.25);
+    }
+
+    .nav-glass {
+      background: rgba(12, 11, 10, 0.72);
+      backdrop-filter: blur(16px) saturate(1.2);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2);
+      border-bottom: 1px solid rgba(212, 168, 83, 0.12);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      .breathing-texture-pulse {
+        animation: none !important;
+      }
+      ::view-transition-group(*),
+      ::view-transition-old(*),
+      ::view-transition-new(*) {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Навигация (glass, появляется при скролле) -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <nav class="max-w-7xl mx-auto px-5 md:px-8 py-3.5 md:py-4 flex items-center justify-between gap-4">
+      <a href="#hero" class="brand-logo" aria-label="Pikuza Julya — на главную">
+        <img
+          class="brand-logo__img brand-logo__img--nav"
+          src="images/logo-pikuza-julya-nav.png"
+          alt="Pikuza Julya"
+          width="480"
+          height="160"
+          decoding="async"
+        />
+      </a>
+      <ul class="hidden md:flex gap-8 text-xs font-medium tracking-[0.12em] uppercase text-marble/70">
+        <li><a href="#about" class="nav-link relative hover:text-marble transition-colors">Технология</a></li>
+        <li><a href="#gallery" class="nav-link relative hover:text-marble transition-colors">Работы</a></li>
+        <li><a href="#benefits" class="nav-link relative hover:text-marble transition-colors">Плюсы</a></li>
+        <li><a href="#contact" class="nav-link relative hover:text-marble transition-colors">Контакт</a></li>
+      </ul>
+      <a href="#contact" class="hidden sm:inline-flex btn-primary !py-2.5 !px-5 !text-xs">
+        Консультация
+      </a>
+    </nav>
+  </header>
+
+  <!--
+    SMOOTH SCROLL: структура #smooth-wrapper / #smooth-content совместима с GSAP ScrollSmoother.
+    ScrollSmoother — плагин Club GreenSock (нет в бесплатном CDN). Здесь Lenis + ScrollTrigger
+    дают тот же плавный скролл и корректные триггеры (см. блок MOTION внизу).
+  -->
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- ========== 1. HERO ========== -->
+      <section id="hero" class="relative min-h-screen flex items-end overflow-hidden" data-section="hero">
+        <div class="absolute inset-0 -z-10">
+          <img
+            src="images/hero-bas-relief.jpg"
+            alt="Объёмное панно с орнаментальной лепниной в гостиной"
+            class="hero-bg w-full h-full object-cover"
+            data-parallax="hero-bg"
+          />
+          <div class="hero-overlay absolute inset-0"></div>
+        </div>
+
+        <div class="relative w-full max-w-7xl mx-auto px-6 pb-20 md:pb-28 pt-28 md:pt-36">
+          <p class="hero-eyebrow section-label !text-marble/60 mb-8 opacity-0">
+            Скульптурная отделка
+          </p>
+          <h1 class="hero-title headline-xl text-5xl sm:text-6xl md:text-8xl lg:text-[7.5rem] text-marble max-w-5xl">
+            <span class="block overflow-hidden"><span class="hero-line inline-block">Барельеф</span></span>
+            <span class="block overflow-hidden mt-1 md:mt-2"><span class="hero-line inline-block text-gradient">на стенах</span></span>
+          </h1>
+          <p class="hero-desc mt-8 text-marble/70 text-base md:text-lg max-w-lg leading-relaxed opacity-0">
+            Объёмная лепнина превращает плоскость в скульптуру. Классика, минимализм и авторские панно под ваш интерьер.
+          </p>
+          <div class="hero-cta mt-10 flex flex-wrap gap-3 md:gap-4 opacity-0">
+            <a href="#gallery" class="btn-primary">
+              Смотреть работы
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#contact" class="btn-ghost">Заказать эскиз</a>
+          </div>
+          <div class="hero-stats opacity-0">
+            <div class="hero-stat"><strong>15+</strong><span>лет в лепнине</span></div>
+            <div class="hero-stat"><strong>120</strong><span>проектов</span></div>
+            <div class="hero-stat"><strong>3D</strong><span>визуализация</span></div>
+          </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-hint animate-bounce">
+          Листайте
+        </div>
+      </section>
+
+      <!-- ========== 2. О ТЕХНОЛОГИИ ========== -->
+      <section id="about" class="relative py-28 md:py-40 overflow-hidden" data-section="about" data-bg="sand">
+        <div class="section-texture breathing-texture-wrap absolute inset-0" aria-hidden="true">
+          <div class="breathing-texture-inner" data-breathing-scroll>
+            <div class="breathing-texture-pulse" style="background-image: url('images/gallery-01-floral.jpg')"></div>
+          </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative">
+          <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+            <div class="about-text">
+              <span class="section-label">01 — Технология</span>
+              <h2 class="about-heading font-display headline-xl text-3xl md:text-5xl lg:text-6xl text-charcoal mt-6">
+                Что такое барельеф?
+              </h2>
+              <p class="about-p mt-6 text-stone text-lg leading-relaxed">
+                Барельеф — это объёмное изображение, выступающее из плоскости стены. Мы создаём 3D-композиции из гипса, композитных смесей и декоративных покрытий: от тонкого рельефа до глубокой пластики с игрой света и тени.
+              </p>
+              <p class="about-p mt-4 text-stone leading-relaxed">
+                Каждый проект начинается с эскиза и 3D-визуализации. Монтаж выполняется бесшовно — панно «врастает» в архитектуру помещения.
+              </p>
+              <ul class="about-list mt-10 space-y-4">
+                <li class="flex items-start gap-3 text-charcoal">
+                  <span class="w-2 h-2 mt-2 rounded-full bg-gold shrink-0"></span>
+                  Индивидуальный рисунок под стиль интерьера
+                </li>
+                <li class="flex items-start gap-3 text-charcoal">
+                  <span class="w-2 h-2 mt-2 rounded-full bg-gold shrink-0"></span>
+                  Ручная лепка и точная подгонка на объекте
+                </li>
+                <li class="flex items-start gap-3 text-charcoal">
+                  <span class="w-2 h-2 mt-2 rounded-full bg-gold shrink-0"></span>
+                  Покрытия под мрамор, золото, патину
+                </li>
+              </ul>
+            </div>
+            <div class="about-visual relative">
+              <div class="about-img-wrap relative rounded-2xl overflow-hidden shadow-2xl">
+                <img
+                  src="images/about-craft.jpg"
+                  alt="Ручная работа — нанесение гипсовой лепнины на стену"
+                  class="about-img w-full aspect-[4/5] object-cover"
+                  data-relief-zoom
+                />
+              </div>
+              <div class="about-badge absolute -bottom-6 -left-4 md:-left-8 glass-card rounded-xl px-6 py-4 text-marble">
+                <span class="font-display text-3xl text-gold">15+</span>
+                <span class="block text-sm text-marble/80 mt-1">лет опыта в лепнине</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 3. ГАЛЕРЕЯ (View Transitions, без тяжёлого GSAP) ========== -->
+      <section id="gallery" class="relative py-28 md:py-40" data-section="gallery" data-bg="charcoal">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <div class="gallery-header flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 md:mb-16">
+            <div class="max-w-xl">
+              <span class="section-label !text-gold">02 — Портфолио</span>
+              <h2 class="font-display headline-xl text-3xl md:text-5xl lg:text-6xl text-marble mt-6">Галерея работ</h2>
+              <p class="text-marble/45 mt-4 text-sm md:text-base max-w-sm">Нажмите на проект — откроется полноэкранный просмотр</p>
+            </div>
+            <p class="font-display text-4xl md:text-5xl font-extrabold text-marble/10 tabular-nums">07</p>
+          </div>
+
+          <!-- data-gallery: JSON в разметке — lightbox не зависит от GSAP/Lenis/View Transitions -->
+          <div id="gallery-mosaic" class="gallery-mosaic" role="list"></div>
+          <script type="application/json" id="gallery-data">
+          [
+            {"src":"images/hero-bas-relief.jpg","title":"Панно в гостиной","meta":"Авторский барельеф · 12 м²","alt":"Крупное панно с барельефом","hero":true},
+            {"src":"images/gallery-01-floral.jpg","title":"Цветочный орнамент","meta":"Лепной барельеф · кабинет","alt":"Цветочный барельеф из гипса"},
+            {"src":"images/gallery-02-wave-panel.jpg","title":"Волновая панель","meta":"3D panel · минимализм","alt":"3D панель с волновым рельефом"},
+            {"src":"images/gallery-03-medallion.jpg","title":"Классический медальон","meta":"Салон · круглая композиция","alt":"Медальон в лепнине"},
+            {"src":"images/gallery-04-panorama.jpg","title":"Панорамный фриз","meta":"Лестничный холл · 8 м","alt":"Панорамный фриз"},
+            {"src":"images/gallery-05-geometric-gold.jpg","title":"Геометрия с золотом","meta":"Ресторан · патина","alt":"Геометрические панели"},
+            {"src":"images/gallery-06-bedroom-relief.jpg","title":"Рельеф в спальне","meta":"Органическая пластика","alt":"Рельеф в спальне"}
+          ]
+          </script>
+        </div>
+      </section>
+
+      <!-- ========== 4. ПРЕИМУЩЕСТВА ========== -->
+      <section id="benefits" class="relative py-28 md:py-40 bg-marble overflow-hidden" data-section="benefits" data-bg="marble">
+        <div class="breathing-texture-wrap absolute inset-0" aria-hidden="true">
+          <div class="breathing-texture-inner" data-breathing-scroll>
+            <div class="breathing-texture-pulse" style="background-image: url('images/gallery-02-wave-panel.jpg')"></div>
+          </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+          <div class="benefits-header max-w-2xl mb-16 md:mb-20">
+            <span class="section-label">03 — Преимущества</span>
+            <h2 class="font-display headline-xl text-3xl md:text-5xl lg:text-6xl text-charcoal mt-6">3D-барельеф на стене</h2>
+            <p class="text-stone mt-4 text-base md:text-lg">Декор, который не устаревает и задаёт характер пространству</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
+            <div class="benefit-card">
+              <p class="benefit-num">01</p>
+              <div class="benefit-icon w-12 h-12 rounded-xl flex items-center justify-center mb-5" data-icon>
+                <svg class="w-8 h-8 text-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-charcoal text-lg">Игра света</h3>
+              <p class="text-stone text-sm mt-3 leading-relaxed">Рельеф меняется в течение дня — живые тени и глубина</p>
+            </div>
+
+            <div class="benefit-card">
+              <p class="benefit-num">02</p>
+              <div class="benefit-icon w-12 h-12 rounded-xl flex items-center justify-center mb-5" data-icon>
+                <svg class="w-8 h-8 text-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-charcoal text-lg">Под архитектуру</h3>
+              <p class="text-stone text-sm mt-3 leading-relaxed">Индивидуальный масштаб под высоту потолков и ниши</p>
+            </div>
+
+            <div class="benefit-card">
+              <p class="benefit-num">03</p>
+              <div class="benefit-icon w-12 h-12 rounded-xl flex items-center justify-center mb-5" data-icon>
+                <svg class="w-8 h-8 text-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-charcoal text-lg">Долговечность</h3>
+              <p class="text-stone text-sm mt-3 leading-relaxed">Прочные составы, стойкие к влаге и УФ-покрытия</p>
+            </div>
+
+            <div class="benefit-card">
+              <p class="benefit-num">04</p>
+              <div class="benefit-icon w-12 h-12 rounded-xl flex items-center justify-center mb-5" data-icon>
+                <svg class="w-8 h-8 text-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+              </div>
+              <h3 class="font-display font-semibold text-charcoal text-lg">Премиум-вид</h3>
+              <p class="text-stone text-sm mt-3 leading-relaxed">Ручная работа — каждая деталь уникальна</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 5. КОНТАКТЫ ========== -->
+      <section id="contact" class="relative py-28 md:py-40 overflow-hidden" data-section="contact" data-bg="beige">
+        <div class="absolute inset-0 bg-gradient-to-br from-sand via-beige/80 to-terracotta/10"></div>
+        <div class="max-w-7xl mx-auto px-6 relative">
+          <div class="grid lg:grid-cols-2 gap-16 items-start">
+            <div class="contact-text">
+              <span class="section-label">04 — Контакт</span>
+              <h2 class="font-display headline-xl text-3xl md:text-5xl lg:text-6xl text-charcoal mt-6">Бесплатная консультация</h2>
+              <p class="text-stone mt-6 text-lg leading-relaxed">
+                Опишите помещение и пожелания — мы подготовим эскиз и смету в течение 3 рабочих дней.
+              </p>
+              <div class="mt-10 space-y-4 text-charcoal">
+                <p><span class="text-stone text-sm block">Телефон</span> +7 (495) 123-45-67</p>
+                <p><span class="text-stone text-sm block">Email</span> hello@relief-art.ru</p>
+                <p><span class="text-stone text-sm block">Студия</span> Москва, Арбат</p>
+              </div>
+            </div>
+
+            <form class="contact-form p-8 md:p-10" action="#" method="post" onsubmit="return false;">
+              <div class="space-y-6">
+                <div>
+                  <label for="name" class="block text-sm font-medium text-charcoal mb-2">Имя</label>
+                  <input type="text" id="name" name="name" required class="form-input w-full px-4 py-3 rounded-xl border border-beige bg-marble text-charcoal transition-shadow" placeholder="Александр" />
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-charcoal mb-2">Телефон</label>
+                  <input type="tel" id="phone" name="phone" required class="form-input w-full px-4 py-3 rounded-xl border border-beige bg-marble text-charcoal transition-shadow" placeholder="+7 ___ ___-__-__" />
+                </div>
+                <div>
+                  <label for="message" class="block text-sm font-medium text-charcoal mb-2">Сообщение</label>
+                  <textarea id="message" name="message" rows="4" class="form-input w-full px-4 py-3 rounded-xl border border-beige bg-marble text-charcoal resize-none transition-shadow" placeholder="Площадь стены, стиль интерьера…"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-terracotta text-marble font-semibold rounded-xl hover:bg-terracotta/90 transition-colors contact-submit">
+                  Отправить заявку
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 6. FOOTER ========== -->
+      <footer class="bg-charcoal text-marble/70 py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+          <div class="text-center md:text-left">
+            <a href="#hero" class="brand-logo" aria-label="Pikuza Julya — на главную">
+              <img
+                class="brand-logo__img brand-logo__img--footer"
+                src="images/logo-pikuza-julya-full.png"
+                alt="Pikuza Julya — Artisan Plaster Bas-Relief Studio"
+                width="640"
+                height="320"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <p class="text-sm mt-4 text-marble/50">Авторская студия © 2026</p>
+          </div>
+          <div class="flex gap-8 text-sm">
+            <a href="#about" class="hover:text-gold transition-colors">О нас</a>
+            <a href="#gallery" class="hover:text-gold transition-colors">Галерея</a>
+            <a href="#contact" class="hover:text-gold transition-colors">Контакты</a>
+          </div>
+          <p class="text-xs text-marble/40">Визуализация: AI · папка images/</p>
+        </div>
+      </footer>
+
+    </div><!-- /smooth-content -->
+  </div><!-- /smooth-wrapper -->
+
+  <!-- Lightbox вне #smooth-wrapper — стабильный клик и скролл -->
+  <div id="gallery-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <button type="button" class="lightbox__close" data-lightbox-close aria-label="Закрыть">
+      <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Предыдущее">
+      <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Следующее">
+      <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <div class="lightbox__stage">
+      <img id="lightbox-image" class="lightbox__img" alt="" />
+    </div>
+    <footer class="lightbox__footer">
+      <p class="section-label !text-gold !text-[10px] mb-1">Проект</p>
+      <h3 id="lightbox-title" class="lightbox__title"></h3>
+      <p id="lightbox-meta" class="lightbox__meta"></p>
+      <p id="lightbox-counter" class="lightbox__counter"></p>
+      <p class="lightbox__swipe-hint" aria-hidden="true">Свайп влево / вправо — смена кадра</p>
+    </footer>
+  </div>
+
+  <!-- GSAP + ScrollTrigger (бесплатные CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <!-- Lenis: плавный скролл (аналог ScrollSmoother в связке с ScrollTrigger) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <script>
+    /* ============================================================
+       MOTION DESIGN — GSAP ScrollTrigger + плавный скролл (Lenis)
+       ScrollSmoother (Club GSAP) заменён на Lenis с той же обёрткой
+       #smooth-wrapper / #smooth-content для совместимости API.
+       ============================================================ */
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobile = window.matchMedia('(max-width: 768px)').matches;
+
+    /* --- SMOOTH SCROLL: инициализация Lenis + синхронизация с GSAP ticker --- */
+    const lenis = new Lenis({
+      duration: 1.2,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+      touchMultiplier: 1.8,
+    });
+
+    lenis.on('scroll', ScrollTrigger.update);
+
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
+    });
+    gsap.ticker.lagSmoothing(0);
+
+    /* Плавный переход по якорям */
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener('click', (e) => {
+        const id = anchor.getAttribute('href');
+        if (!id || id === '#') return;
+        const target = document.querySelector(id);
+        if (!target) return;
+        e.preventDefault();
+        lenis.scrollTo(target, { offset: 0, duration: 1.4 });
+      });
+    });
+
+    /* --- HERO: анимация при загрузке (fade, scale, смещение) --- */
+    function initHeroAnimation() {
+      if (prefersReducedMotion) {
+        gsap.set(['.hero-eyebrow', '.hero-desc', '.hero-cta', '.hero-stats', '.hero-line'], { opacity: 1, y: 0 });
+        return;
+      }
+
+      const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+
+      tl.to('.hero-eyebrow', { opacity: 1, y: 0, duration: 0.8, delay: 0.3 })
+        .from('.hero-line', { yPercent: 110, duration: 1.1, stagger: 0.15 }, '-=0.4')
+        .to('.hero-desc', { opacity: 1, y: 0, duration: 0.9 }, '-=0.5')
+        .to('.hero-cta', { opacity: 1, y: 0, duration: 0.8 }, '-=0.6')
+        .to('.hero-stats', { opacity: 1, y: 0, duration: 0.8 }, '-=0.4');
+
+      gsap.from('.hero-bg', {
+        scale: 1.2,
+        duration: 2.2,
+        ease: 'power2.out',
+      });
+    }
+
+    /* --- HERO: параллакс фона при скролле --- */
+    function initHeroParallax() {
+      if (prefersReducedMotion || isMobile) return;
+
+      gsap.to('.hero-bg', {
+        yPercent: 25,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#hero',
+          start: 'top top',
+          end: 'bottom top',
+          scrub: 1.2,
+        },
+      });
+    }
+
+    /* --- ABOUT: появление из разных направий при входе в секцию --- */
+    function initAboutSection() {
+      if (prefersReducedMotion) return;
+
+      gsap.from('.about-heading, .about-p', {
+        x: -60,
+        opacity: 0,
+        duration: 1,
+        stagger: 0.12,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.about-text',
+          start: 'top 78%',
+          toggleActions: 'play none none reverse',
+        },
+      });
+
+      gsap.from('.about-list li', {
+        x: -40,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.1,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '.about-list',
+          start: 'top 85%',
+        },
+      });
+
+      gsap.from('.about-img-wrap', {
+        x: 80,
+        opacity: 0,
+        scale: 0.92,
+        duration: 1.2,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.about-visual',
+          start: 'top 75%',
+          toggleActions: 'play none none reverse',
+        },
+      });
+
+      gsap.from('.about-badge', {
+        y: 40,
+        opacity: 0,
+        duration: 0.9,
+        delay: 0.3,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '.about-visual',
+          start: 'top 70%',
+        },
+      });
+
+      /* «Оживание» барельефа: zoom-out + лёгкое смещение + тень */
+      gsap.fromTo(
+        '[data-relief-zoom]',
+        { scale: 1.15, y: 30 },
+        {
+          scale: 1,
+          y: 0,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '[data-relief-zoom]',
+            start: 'top 85%',
+            end: 'bottom 30%',
+            scrub: 1.5,
+          },
+        }
+      );
+    }
+
+    /* --- GALLERY v2: рендер плиток + lightbox (без View Transitions / без GSAP на карточках) --- */
+    function initGallery() {
+      const mosaic = document.getElementById('gallery-mosaic');
+      const dataEl = document.getElementById('gallery-data');
+      const lightbox = document.getElementById('gallery-lightbox');
+      const lbImg = document.getElementById('lightbox-image');
+      const lbTitle = document.getElementById('lightbox-title');
+      const lbMeta = document.getElementById('lightbox-meta');
+      const lbCounter = document.getElementById('lightbox-counter');
+
+      if (!mosaic || !dataEl || !lightbox) return;
+
+      let photos = [];
+      try {
+        photos = JSON.parse(dataEl.textContent);
+      } catch (e) {
+        console.error('Gallery data parse error', e);
+        return;
+      }
+
+      /* Рендер сетки */
+      mosaic.innerHTML = photos
+        .map(
+          (p, i) => `
+        <button type="button" class="gallery-tile${p.hero ? ' gallery-tile--hero' : ''}" data-index="${i}" aria-label="Открыть: ${p.title}">
+          <span class="gallery-tile__media">
+            <img class="gallery-tile__img" src="${p.src}" alt="${p.alt}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async" />
+          </span>
+          <span class="gallery-tile__info">
+            <span class="gallery-tile__title">${p.title}</span>
+            <span class="gallery-tile__meta">${p.meta}</span>
+          </span>
+        </button>`
+        )
+        .join('');
+
+      const tiles = mosaic.querySelectorAll('.gallery-tile');
+      let current = -1;
+      let busy = false;
+
+      /* Появление плиток — IntersectionObserver, не конфликтует с Lenis */
+      const revealObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObs.unobserve(entry.target);
+            }
+          });
+        },
+        { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }
+      );
+      tiles.forEach((tile, i) => {
+        tile.style.animationDelay = `${i * 0.06}s`;
+        revealObs.observe(tile);
+        if (prefersReducedMotion) tile.classList.add('is-visible');
+      });
+
+      /* Заголовок секции — лёгкий GSAP только на header */
+      if (!prefersReducedMotion) {
+        gsap.from('.gallery-header > *', {
+          y: 28,
+          opacity: 0,
+          duration: 0.6,
+          stagger: 0.07,
+          ease: 'power2.out',
+          scrollTrigger: { trigger: '#gallery', start: 'top 85%', once: true },
+        });
+      }
+
+      function preload(src) {
+        const im = new Image();
+        im.src = src;
+      }
+
+      function showPhoto(index) {
+        const p = photos[index];
+        if (!p) return;
+        lbImg.classList.add('is-loading');
+        lbImg.onload = () => lbImg.classList.remove('is-loading');
+        lbImg.onerror = () => lbImg.classList.remove('is-loading');
+        lbImg.src = p.src;
+        lbImg.alt = p.alt;
+        lbTitle.textContent = p.title;
+        lbMeta.textContent = p.meta;
+        lbCounter.textContent = `${index + 1} / ${photos.length}`;
+        current = index;
+      }
+
+      function open(index) {
+        if (busy || index < 0 || index >= photos.length) return;
+        busy = true;
+        showPhoto(index);
+        lightbox.classList.add('is-active');
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('lightbox-open');
+        lenis?.stop();
+        setTimeout(() => { busy = false; }, 320);
+      }
+
+      function close() {
+        if (!lightbox.classList.contains('is-active') || busy) return;
+        busy = true;
+        lightbox.classList.remove('is-active');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('lightbox-open');
+        lenis?.start();
+        current = -1;
+        setTimeout(() => {
+          lbImg.removeAttribute('src');
+          busy = false;
+        }, 300);
+      }
+
+      function step(delta) {
+        if (current < 0) return;
+        const next = (current + delta + photos.length) % photos.length;
+        lbImg.classList.add('is-loading');
+        showPhoto(next);
+      }
+
+      mosaic.addEventListener('click', (e) => {
+        const tile = e.target.closest('.gallery-tile');
+        if (!tile) return;
+        const index = Number(tile.dataset.index);
+        if (Number.isNaN(index)) return;
+        if (lightbox.classList.contains('is-active')) {
+          if (index !== current) showPhoto(index);
+        } else {
+          open(index);
+        }
+      });
+
+      mosaic.addEventListener('mouseenter', (e) => {
+        const tile = e.target.closest('.gallery-tile');
+        if (tile) preload(photos[Number(tile.dataset.index)]?.src);
+      }, true);
+
+      document.querySelectorAll('[data-lightbox-close]').forEach((el) => {
+        el.addEventListener('click', close);
+      });
+
+      document.getElementById('lightbox-prev')?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        step(-1);
+      });
+      document.getElementById('lightbox-next')?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        step(1);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('is-active')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') step(-1);
+        if (e.key === 'ArrowRight') step(1);
+      });
+
+      /* MOBILE: свайп влево/вправо для смены кадра в lightbox */
+      (function initLightboxSwipe() {
+        const SWIPE_THRESHOLD = 48;
+        const DIRECTION_LOCK = 1.25;
+        let touchStartX = 0;
+        let touchStartY = 0;
+        let touchActive = false;
+        let isHorizontalSwipe = false;
+
+        function resetSwipeTransform() {
+          lbImg.classList.remove('is-swiping');
+          lbImg.classList.add('snap-back');
+          lbImg.style.transform = '';
+          const onEnd = () => {
+            lbImg.classList.remove('snap-back');
+            lbImg.removeEventListener('transitionend', onEnd);
+          };
+          lbImg.addEventListener('transitionend', onEnd);
+        }
+
+        lightbox.addEventListener(
+          'touchstart',
+          (e) => {
+            if (!lightbox.classList.contains('is-active') || e.touches.length !== 1) return;
+            const t = e.touches[0];
+            touchStartX = t.clientX;
+            touchStartY = t.clientY;
+            touchActive = true;
+            isHorizontalSwipe = false;
+          },
+          { passive: true }
+        );
+
+        lightbox.addEventListener(
+          'touchmove',
+          (e) => {
+            if (!touchActive || !lightbox.classList.contains('is-active')) return;
+            const t = e.touches[0];
+            const dx = t.clientX - touchStartX;
+            const dy = t.clientY - touchStartY;
+
+            if (!isHorizontalSwipe) {
+              if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * DIRECTION_LOCK) {
+                isHorizontalSwipe = true;
+              } else if (Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) {
+                touchActive = false;
+                return;
+              }
+            }
+
+            if (isHorizontalSwipe) {
+              lbImg.classList.add('is-swiping');
+              lbImg.style.transform = `translate3d(${dx * 0.4}px, 0, 0)`;
+            }
+          },
+          { passive: true }
+        );
+
+        lightbox.addEventListener(
+          'touchend',
+          (e) => {
+            if (!touchActive || !lightbox.classList.contains('is-active')) return;
+            touchActive = false;
+
+            const t = e.changedTouches[0];
+            const dx = t.clientX - touchStartX;
+            const dy = t.clientY - touchStartY;
+
+            if (!isHorizontalSwipe || Math.abs(dx) < SWIPE_THRESHOLD || Math.abs(dx) < Math.abs(dy) * DIRECTION_LOCK) {
+              resetSwipeTransform();
+              return;
+            }
+
+            resetSwipeTransform();
+            if (dx < 0) step(1);
+            else step(-1);
+          },
+          { passive: true }
+        );
+
+        lightbox.addEventListener(
+          'touchcancel',
+          () => {
+            touchActive = false;
+            resetSwipeTransform();
+          },
+          { passive: true }
+        );
+      })();
+    }
+
+    /* --- «Дышащая» текстура фона: медленный scale при скролле + лёгкий пульс --- */
+    function initBreathingTexture() {
+      if (prefersReducedMotion) {
+        gsap.set('[data-breathing-scroll]', { scale: 1 });
+        document.querySelectorAll('.breathing-texture-pulse').forEach((el) => {
+          el.style.animation = 'none';
+        });
+        return;
+      }
+
+      document.querySelectorAll('[data-breathing-scroll]').forEach((layer) => {
+        const section = layer.closest('section') || document.body;
+
+        gsap.fromTo(
+          layer,
+          { scale: 1 },
+          {
+            scale: 1.14,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: section,
+              start: 'top bottom',
+              end: 'bottom top',
+              scrub: 2.8,
+            },
+          }
+        );
+      });
+    }
+
+    /* --- Навигация: glass при скролле --- */
+    function initHeaderScroll() {
+      const header = document.getElementById('site-header');
+      ScrollTrigger.create({
+        start: 'top -80',
+        end: 99999,
+        onUpdate: (self) => {
+          if (self.scroll() > 60) {
+            header.classList.add('nav-glass');
+          } else {
+            header.classList.remove('nav-glass');
+          }
+        },
+      });
+    }
+
+    /* --- BENEFITS: иконки scale + fade-in --- */
+    function initBenefitsSection() {
+      if (prefersReducedMotion) return;
+
+      gsap.from('.benefits-header > *', {
+        y: 40,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.1,
+        scrollTrigger: {
+          trigger: '.benefits-header',
+          start: 'top 82%',
+        },
+      });
+
+      gsap.utils.toArray('.benefit-card').forEach((card, i) => {
+        gsap.from(card, {
+          y: 60,
+          opacity: 0,
+          scale: 0.85,
+          duration: 0.85,
+          delay: i * 0.08,
+          ease: 'back.out(1.4)',
+          scrollTrigger: {
+            trigger: card,
+            start: 'top 90%',
+            toggleActions: 'play none none reverse',
+          },
+        });
+
+        const icon = card.querySelector('[data-icon]');
+        gsap.from(icon, {
+          scale: 0,
+          rotation: -180,
+          duration: 0.9,
+          ease: 'back.out(2)',
+          scrollTrigger: {
+            trigger: card,
+            start: 'top 88%',
+          },
+        });
+      });
+    }
+
+    /* --- CONTACT: fade-in снизу --- */
+    function initContactSection() {
+      if (prefersReducedMotion) return;
+
+      gsap.from('.contact-text > *', {
+        x: -50,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.1,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.contact-text',
+          start: 'top 78%',
+        },
+      });
+
+      gsap.from('.contact-form', {
+        y: 80,
+        opacity: 0,
+        scale: 0.96,
+        duration: 1,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.contact-form',
+          start: 'top 82%',
+        },
+      });
+    }
+
+    /* --- Смена фона body при переходе между секциями --- */
+    function initSectionBackgrounds() {
+      const bgMap = {
+        hero: '#0C0B0A',
+        sand: '#E5DDD2',
+        charcoal: '#0C0B0A',
+        marble: '#F4F0E8',
+        beige: '#E5DDD2',
+      };
+
+      document.querySelectorAll('[data-section]').forEach((section) => {
+        const bgKey = section.dataset.bg || 'marble';
+        const color = bgMap[bgKey] || bgMap.marble;
+
+        ScrollTrigger.create({
+          trigger: section,
+          start: 'top 60%',
+          end: 'bottom 40%',
+          onEnter: () => gsap.to('body', { backgroundColor: color, duration: 0.8, ease: 'power2.inOut' }),
+          onEnterBack: () => gsap.to('body', { backgroundColor: color, duration: 0.8, ease: 'power2.inOut' }),
+        });
+      });
+    }
+
+    /* --- Форма: микро-анимация кнопки --- */
+    document.querySelector('.contact-submit')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      gsap.fromTo(
+        e.currentTarget,
+        { scale: 0.95 },
+        { scale: 1, duration: 0.4, ease: 'elastic.out(1, 0.5)' }
+      );
+      alert('Спасибо! Заявка принята (демо).');
+    });
+
+
+    /* --- Инициализация после загрузки --- */
+    window.addEventListener('load', () => {
+      initHeroAnimation();
+      initHeroParallax();
+      initAboutSection();
+      initGallery();
+      initBreathingTexture();
+      initHeaderScroll();
+      initBenefitsSection();
+      initContactSection();
+      initSectionBackgrounds();
+      ScrollTrigger.refresh();
+    });
+
+    window.addEventListener('resize', () => {
+      ScrollTrigger.refresh();
+    });
+  </script>
+</body>
+</html>

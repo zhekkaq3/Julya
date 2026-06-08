@@ -192,9 +192,140 @@
     }
 
     .brand-logo__img--footer {
-      height: auto;
-      width: min(100%, 20rem);
-      filter: drop-shadow(0 4px 24px rgba(0, 0, 0, 0.35));
+      height: 3.1rem;
+      max-width: 15rem;
+      filter: drop-shadow(0 2px 16px rgba(212, 168, 83, 0.2));
+    }
+
+    @media (min-width: 768px) {
+      .brand-logo__img--footer {
+        height: 3.35rem;
+        max-width: 17rem;
+      }
+    }
+
+    .brand-logo--footer:hover {
+      transform: none;
+    }
+
+    .site-footer {
+      background: var(--charcoal);
+      color: rgba(244, 240, 232, 0.65);
+      border-top: 1px solid rgba(212, 168, 83, 0.14);
+      padding: 3rem 0 2.5rem;
+    }
+
+    .site-footer__grid {
+      display: grid;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer__grid {
+        grid-template-columns: minmax(0, 1.4fr) auto auto;
+        gap: 3rem 4rem;
+      }
+    }
+
+    .site-footer__brand {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer__brand {
+        align-items: flex-start;
+        text-align: left;
+      }
+    }
+
+    .site-footer__tagline {
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      color: rgba(244, 240, 232, 0.45);
+      max-width: 16rem;
+      line-height: 1.5;
+    }
+
+    .site-footer__copy {
+      margin-top: 0.75rem;
+      font-size: 0.75rem;
+      color: rgba(244, 240, 232, 0.32);
+    }
+
+    .site-footer__nav-title {
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer__nav-title {
+        text-align: left;
+      }
+    }
+
+    .site-footer__links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.9rem;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer__links {
+        align-items: flex-start;
+      }
+    }
+
+    .site-footer__links a {
+      color: rgba(244, 240, 232, 0.7);
+      transition: color 0.25s ease;
+    }
+
+    .site-footer__links a:hover {
+      color: var(--gold);
+    }
+
+    .site-footer__contact {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.35rem;
+      font-size: 0.85rem;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer__contact {
+        align-items: flex-end;
+        text-align: right;
+      }
+    }
+
+    .site-footer__contact a {
+      color: rgba(244, 240, 232, 0.75);
+      transition: color 0.25s ease;
+    }
+
+    .site-footer__contact a:hover {
+      color: var(--gold);
+    }
+
+    .site-footer__contact-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(244, 240, 232, 0.35);
     }
 
     .hero-overlay {
@@ -984,28 +1115,39 @@
       </section>
 
       <!-- ========== 6. FOOTER ========== -->
-      <footer class="bg-charcoal text-marble/70 py-12 md:py-16">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
-          <div class="text-center md:text-left">
-            <a href="#hero" class="brand-logo" aria-label="Pikuza Julya — на главную">
+      <footer class="site-footer">
+        <div class="max-w-7xl mx-auto px-6 site-footer__grid">
+          <div class="site-footer__brand">
+            <a href="#hero" class="brand-logo brand-logo--footer" aria-label="Pikuza Julya — на главную">
               <img
                 class="brand-logo__img brand-logo__img--footer"
-                src="images/logo-pikuza-julya-full.png"
-                alt="Pikuza Julya — Artisan Plaster Bas-Relief Studio"
-                width="640"
-                height="320"
+                src="images/logo-pikuza-julya-nav.png"
+                alt="Pikuza Julya"
+                width="480"
+                height="160"
                 loading="lazy"
                 decoding="async"
               />
             </a>
-            <p class="text-sm mt-4 text-marble/50">Авторская студия © 2026</p>
+            <p class="site-footer__tagline">Авторский барельеф и скульптурная лепнина для интерьеров</p>
+            <p class="site-footer__copy">© 2026 Pikuza Julya</p>
           </div>
-          <div class="flex gap-8 text-sm">
-            <a href="#about" class="hover:text-gold transition-colors">О нас</a>
-            <a href="#gallery" class="hover:text-gold transition-colors">Галерея</a>
-            <a href="#contact" class="hover:text-gold transition-colors">Контакты</a>
+
+          <nav aria-label="Навигация в подвале">
+            <p class="site-footer__nav-title">Разделы</p>
+            <div class="site-footer__links">
+              <a href="#about">Технология</a>
+              <a href="#gallery">Галерея</a>
+              <a href="#benefits">Преимущества</a>
+              <a href="#contact">Контакт</a>
+            </div>
+          </nav>
+
+          <div class="site-footer__contact">
+            <span class="site-footer__contact-label">Связаться</span>
+            <a href="#contact">Заказать эскиз</a>
+            <a href="mailto:hello@relief-art.ru">hello@relief-art.ru</a>
           </div>
-          <p class="text-xs text-marble/40">Визуализация: AI · папка images/</p>
         </div>
       </footer>
 
